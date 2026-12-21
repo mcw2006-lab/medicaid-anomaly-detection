@@ -7,6 +7,8 @@ The goal is to distinguish normal variation from high-risk anomalies by combinin
 
 **Built as a Python-based analysis pipeline to model billing baselines and detect anomalies.**
 
+This repository is a case study; the analysis code and data are not included.
+
 ---
 
 ## Key Insight
@@ -73,9 +75,7 @@ When combining service time, travel requirements, and additional same-day billin
 ---
 
 ## Repo Contents
-- `analysis.py` – core anomaly detection logic  
-- `sample_data.csv` – example dataset  
-- `README.md` – summary and findings  
+This repository contains the written case study in `README.md`. The analysis code and dataset are not included.
 
 ---
 
